@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+node_modules/
+dist/
+desktop.ini
+.DS_Store
+*.db
+*.sqlite
